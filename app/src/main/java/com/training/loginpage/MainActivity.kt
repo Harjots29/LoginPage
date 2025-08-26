@@ -109,7 +109,7 @@ fun Login() {
                         nameError = null },
                     label = { Text("Enter Your Name") },
                     placeholder = {Text("Type here...")},
-                    isError = emailError != null,
+                    isError = nameError != null,
                     modifier = Modifier.fillMaxWidth()
                 )
                 if (nameError != null) {
